@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-codex-headers
+      name: dsh-codex-headers
+      config:
+        profile: desktop
+        providers: [openai, openai-codex]
+        extra: true

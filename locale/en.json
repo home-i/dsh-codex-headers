@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Codex headers",
+    "description": "Open Settings → Codex headers to choose model providers and preview the headers for Codex Desktop, the terminal UI, or codex exec. Applies to pi-ai inference requests. The default providers are openai and openai-codex."
+  }
+}

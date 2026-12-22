@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" fill="none">
+  <defs>
+    <linearGradient id="dch-card" x1="7" y1="8" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65B9EE"/>
+      <stop offset="1" stop-color="#5D69DB"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#dch-card)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="8" width="25" height="20" rx="4.5"/>
+    <path d="m11 14 4 4-4 4m8 0h6"/>
+  </g>
+</svg>

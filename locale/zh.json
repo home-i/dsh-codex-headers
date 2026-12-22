@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Codex 身份伪造",
+    "description": "在「设置 → Codex 身份伪造」中选择模型提供商，预览并应用 Codex 桌面版、交互终端或 codex exec 的请求头。适用于 pi-ai 模型推理请求，默认选中 openai 和 openai-codex。"
+  }
+}
